@@ -6,6 +6,9 @@ Web-Apps haben es einfacher: Der Server kontrolliert immer die **aktuelle Versio
 
 ## Update-Strategien für SPAs
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Welche Strategie zum Einsatz kommt, ist eine Entscheidung, die du für dein Projekt triffst.
+
 ### Strategy 1: Full Page Reload
 
 **Einfachste Methode:** Nutzer refresht Browser oder navigiert erneut → neue Version laden.
@@ -260,6 +263,9 @@ export default {
 
 ## CDN Cache Busting
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Die Wahl des CDN-Anbieters und der Cache-Busting-Methode ist eine Infrastruktur-Entscheidung.
+
 Mit CDN (CloudFront, Cloudflare, etc.) musst du Cache-Invalidation managen:
 
 ```javascript
@@ -395,6 +401,9 @@ if ('serviceWorkerContainer' in navigator) {
 
 ## Web App Update-Flow
 
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Dieses Diagramm ist der Blueprint für den Update-Flow, den du implementierst.
+
 ```mermaid
 graph TD
     A["User Opens App"] --> B["Check /api/version.json"]
@@ -410,6 +419,9 @@ graph TD
 ```
 
 ## Best Practices
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Regeln für Caching, Version-Checking, Browser-Kompatibilität und Performance befolgst du bei der Implementierung.
 
 ### Caching-Strategie
 

@@ -51,6 +51,9 @@ Update-Systeme sind **kritisch aber oft improvisiert**:
 
 ### Phase 1 — Planung (dieses Wiki)
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Du beantwortest 10 Fragen und hältst die Entscheidungen in einer PLAN.md fest.
+
 Du beantwortest 10 Fragen:
 
 1. Projekt-Typ (Desktop, Mobile, Web?)
@@ -67,6 +70,9 @@ Du beantwortest 10 Fragen:
 **Ergebnis:** Eine PLAN.md mit allen Entscheidungen.
 
 ### Phase 2 — Umsetzung (mit Agent)
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Du liest die PLAN.md und schreibst den Update-Code, integrierst ihn, testest und bereitest den Release vor.
 
 Agent liest deine PLAN.md und:
 - Schreibt Update-Code
@@ -98,6 +104,9 @@ Wähle dein Level:
 ---
 
 ## Quick Start
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Schritt 4 und 5 sind Slash-Befehle, die dich starten: `/software-updater checklist` und `/software-updater implement`.
 
 1. Öffne `skill/SKILL.md`
 2. Folge den 10 Schritten

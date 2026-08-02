@@ -8,6 +8,9 @@ GitHub bietet native Tools für Releases: Tags, Release-Notes, Binaries. Mit Git
 
 ### Manuell (GUI)
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Diese Schritte führst du manuell im GitHub-Web-Interface aus.
+
 1. Gehe zu **Releases** in deinem GitHub Repo
 2. Click **"Create a new release"**
 3. Trage **Tag-Name** ein: `v2.1.0`
@@ -40,6 +43,9 @@ gh release download v2.1.0 --pattern "*.exe"
 ```
 
 ## GitHub Actions Workflow
+
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Die Repository-Secrets (z. B. Signing-Zertifikate, Apple-ID) richtest du einmalig in den GitHub-Einstellungen ein.
 
 ### Automatische Release bei Tag
 
@@ -217,6 +223,9 @@ git log ${PREVIOUS_VERSION}..${CURRENT_VERSION} --grep="^BREAKING" --oneline
 ```
 
 ### Conventional Commits
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Dieses Format befolgst du beim Formulieren von Commit-Messages.
 
 **Format:** `<type>(<scope>): <subject>`
 
@@ -440,6 +449,9 @@ function readChangelog(version) {
 ```
 
 ## Release Checkliste
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Checkliste arbeitest du vor jedem Release ab.
 
 ```markdown
 ## Pre-Release Checklist

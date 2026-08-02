@@ -92,6 +92,9 @@ Weniger gebräuchlich, aber semantisch richtig.
 
 ## Backwards-Kompatibilität (Goldene Regel)
 
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Regel befolgst du bei jeder API-Änderung, die du implementierst.
+
 **Niemals Breaking Changes machen ohne:**
 
 1. **Deprecation Period** (3–6 Monate Vorwarnung)
@@ -173,6 +176,9 @@ app.get('/api/users/:id', (req, res) => {
 
 ### Feature Flag Management (LaunchDarkly, Unleash)
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Account und Client-Key beim Feature-Flag-Dienst richtest du einmalig ein.
+
 ```javascript
 // Unleash SDK Example
 const { initialize } = require('unleash-client');
@@ -191,6 +197,9 @@ unleash.on('ready', () => {
 ```
 
 ## Graduelle Deployment-Strategie
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Dieses Diagramm ist der Blueprint für das Rollout, das du implementierst.
 
 ```mermaid
 graph LR
@@ -414,6 +423,9 @@ done
 ```
 
 ## Backwards-Kompatibilität Checkliste
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Checkliste prüfst du, bevor du ein Backend-Update ausrollst.
 
 - [ ] Keine Felder aus Response entfernt
 - [ ] Keine erforderlichen neuen Fields hinzugefügt

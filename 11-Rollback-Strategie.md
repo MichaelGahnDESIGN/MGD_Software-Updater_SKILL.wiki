@@ -6,6 +6,9 @@ Selbst beste Updates können fehlschlagen: Crashes, Datenbank-Fehler, Netzwerk-P
 
 ## Rollback-Trigger
 
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Dieses Diagramm ist der Blueprint für die Rollback-Auslöser, die du implementierst.
+
 ```mermaid
 graph TD
     A["Update Installiert"] --> B{"Fehler?"}
@@ -366,6 +369,9 @@ async function performRollback() {
 
 ## Rollback Decision Tree
 
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Dieser Entscheidungsbaum ist der Blueprint für die Rollback-Logik, die du implementierst.
+
 ```mermaid
 graph TD
     A["Update Complete"] --> B["Monitor for Errors<br/>30 Seconds"]
@@ -500,6 +506,9 @@ async function rollbackDatabase(fromVersion, toVersion) {
 ```
 
 ## Testing Rollback
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Testfälle schreibst und führst du aus, um die Rollback-Logik abzusichern.
 
 ```javascript
 // Simulate various failures

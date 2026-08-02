@@ -167,6 +167,9 @@ Best Practice: Update-Dialog nur bei wirklichen Updates zeigen, nicht bei jedem 
 
 ### F: Wie vermeide ich Malware-Updates?
 
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese 10 Punkte implementierst du gegen Malware-Updates.
+
 **A:** Siehe Kapitel 7 (Sicherheit) - 10-Punkt-Checkliste:
 
 1. **HTTPS only** für Download-URLs
@@ -239,6 +242,9 @@ App → Your Server
 
 ### F: Darf ich Update-Daten sammeln?
 
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Erlaubt/Nicht-erlaubt-Liste setzt du bei der Telemetrie-Implementierung um.
+
 **A:** Ja, aber mit Einwilligung (Opt-in):
 
 **Allowed (Anonymisiert):**
@@ -282,6 +288,9 @@ Ohne ausdrückliche Einwilligung!
 Auch nicht "anonymisiert" - kombinierte Daten können Menschen identifizieren.
 
 ### F: Muss ich Datenschutzerklärung schreiben?
+
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Diese Datenschutzerklärung verfasst und veröffentlichst du einmalig.
 
 **A:** Ja! Siehe Kapitel 8 - Muster-Datenschutzerklärung dort.
 
@@ -471,6 +480,9 @@ Best Practice: Prüfe nur **einmal täglich**, nicht bei jedem Start.
 Siehe Kapitel 6 (Backend) für Monitoring-Code.
 
 ## Kosten
+
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Die Budget-Entscheidung für Update-Server, Zertifikate und CDN triffst du.
 
 ### F: Kostet ein Update-System Geld?
 

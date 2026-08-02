@@ -6,6 +6,9 @@ Update-Systeme sind ein kritisches Sicherheitsziel: Attackers können über gef�
 
 ## Goldene Sicherheitsregeln (NIEMALS!)
 
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Regeln befolgst du beim Implementieren des Update-Systems.
+
 ### ❌ Regel 1: Private Keys / Tokens in der App
 
 ```javascript
@@ -86,6 +89,9 @@ await installFile(file);
 ```
 
 ## 10-Punkt Sicherheits-Checkliste
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese 10 Punkte arbeitest du beim Implementieren der Sicherheitsmaßnahmen ab.
 
 ### 1. HTTPS für alle Update-URLs
 
@@ -205,6 +211,9 @@ const publicKey = `-----BEGIN PUBLIC KEY-----
 MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1234567890...
 -----END PUBLIC KEY-----`;
 ```
+
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Die sichere Ablage des Private Key (z. B. AWS KMS, HashiCorp Vault) richtest du einmalig ein.
 
 **Private Key MUSS sicher gespeichert sein:**
 - Nicht in Git (verwende `.gitignore`)
@@ -408,6 +417,9 @@ logger.error('Update check failed', {
 
 ## Security-Audit Checkliste
 
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Checkliste prüfst du vor jedem Release.
+
 ```markdown
 ## Pre-Release Security Audit
 
@@ -461,6 +473,9 @@ logger.error('Update check failed', {
 ```
 
 ## Häufige Sicherheits-Fehler
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Tabelle zeigt häufige Fehler und die Mitigation, die du dagegen implementierst.
 
 | Fehler | Risiko | Mitigation |
 |--------|--------|-----------|

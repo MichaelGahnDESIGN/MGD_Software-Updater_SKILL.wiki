@@ -82,6 +82,9 @@ REM Nutzer kann überall ablegen
 
 ### Code-Signierung (Windows)
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Das Code-Signing-Zertifikat musst du einmalig bei einer Zertifizierungsstelle (z. B. Digicert, Sectigo) kaufen und einrichten.
+
 Um UAC-Warnungen zu vermeiden:
 
 ```powershell
@@ -171,6 +174,9 @@ class WindowsUpdater {
 - Sparkle Framework (quasi-Standard) oder Electron Updater
 
 ### Code-Signierung & Notarization
+
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Developer-ID-Zertifikat und Apple-ID-App-Passwort richtest du einmalig in deinem Apple-Developer-Account ein.
 
 ```bash
 # 1. Sign the APP bundle
@@ -419,6 +425,9 @@ sudo apt install myapp
 
 ## Desktop Update-Flow (Unified Pattern)
 
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Dieses Diagramm ist der Blueprint für den plattformübergreifenden Update-Flow, den du implementierst.
+
 ```mermaid
 graph TD
     A["App Start"] --> B["Check for Update<br/>(daily)"]
@@ -483,6 +492,9 @@ graph TD
 ```
 
 ## Best Practices
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Regeln für Sicherheit, Benutzererfahrung und Zuverlässigkeit befolgst du bei der Implementierung.
 
 ### Sicherheit
 

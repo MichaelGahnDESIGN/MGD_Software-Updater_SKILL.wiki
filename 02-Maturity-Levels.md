@@ -6,6 +6,9 @@ Ein Update-System kann auf fünf verschiedenen Reifegrad-Levels implementiert we
 
 Dieses Kapitel hilft dir, den **richtigen Level für dein Projekt** zu wählen.
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Die Wahl des Maturity-Levels ist eine Projekt-Entscheidung, die du vor der Umsetzung triffst.
+
 ## Level 1: Manual Notice
 
 ### Beschreibung
@@ -434,6 +437,9 @@ class EnterpriseUpdater extends SecureUpdater {
 
 ## Level-Entscheidungsmatrix
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Nutze dieses Diagramm, um anhand von Nutzerzahl und Kritikalität deinen Level zu bestimmen.
+
 ```mermaid
 graph TD
     A["Nutzer-Anzahl?"] 
@@ -455,6 +461,9 @@ graph TD
 
 ## Quick-Selection-Tabelle
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Diese Tabelle vergleicht alle Level auf einen Blick.
+
 | Level | Nutzer | Kosten | Zeit | Sicherheit | Features |
 |-------|--------|--------|------|-----------|----------|
 | **1** | < 100 | $ | 4h | ⭐ | Info-Dialog |
@@ -464,6 +473,9 @@ graph TD
 | **5** | 100K+ | $$$$$ | 250h | ⭐⭐⭐⭐⭐ | Staging, Lizenz, Channels |
 
 ## Welcher Level für dich?
+
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Diese Entscheidungskriterien und Szenarien helfen dir, den passenden Level für dein Projekt zu bestimmen.
 
 **Entscheide dich nach:**
 
@@ -481,6 +493,9 @@ graph TD
 - **Enterprise/SaaS:** Level 5
 
 ## Migration zwischen Levels
+
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Die Migrationsroute zwischen Levels ist eine schrittweise Entscheidung, die du je nach Wachstum deines Projekts triffst.
 
 Du musst nicht auf Level 5 starten! Empfohlene Migrationsroute:
 

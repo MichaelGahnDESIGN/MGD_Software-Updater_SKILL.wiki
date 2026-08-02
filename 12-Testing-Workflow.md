@@ -6,6 +6,9 @@ Update-Logik ist kritisch: Fehler können 1 Millionen Nutzer blockieren. Dieses 
 
 ## Unit-Tests
 
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Unit-Tests schreibst du für die Update-Logik.
+
 ### Test: Version Comparison
 
 ```javascript
@@ -207,6 +210,9 @@ describe('Update Check with Mock Server', () => {
 
 ## Scenario-based Tests
 
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Szenarien deckst du mit Tests ab, um Happy Path und Fehlerfälle abzusichern.
+
 ### Happy Path: Update Success
 
 ```javascript
@@ -397,6 +403,9 @@ describe('Error Path: User Cancels', () => {
 
 ## CI/CD Integration Tests
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Repository-Secrets und CI-Einstellungen für diesen Workflow richtest du einmalig ein.
+
 ### GitHub Actions Workflow
 
 ```yaml
@@ -508,6 +517,9 @@ echo "✓ All tests passed"
 ```
 
 ## Test-Abdeckung-Ziel
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Abdeckungsziele strebst du beim Schreiben der Tests an.
 
 ```
 Update System Test Coverage Target:

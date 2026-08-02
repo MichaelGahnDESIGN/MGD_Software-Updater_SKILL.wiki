@@ -99,6 +99,9 @@ function showDetailedUpdateDialog(currentVersion, manifest) {
 
 ### Forced Update Dialog
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Wann ein Update erzwungen wird (z. B. bei kritischen Sicherheitslücken), ist eine Produkt-Entscheidung.
+
 ```
 ┌──────────────────────────────────────────────────┐
 │  SICHERHEITS-UPDATE ERFORDERLICH                 │
@@ -499,6 +502,9 @@ present(alertController, animated: true)
 
 ## Accessibility (a11y)
 
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — ARIA-Labels und Tab-Reihenfolge implementierst du bei jedem Update-Dialog.
+
 ```html
 <!-- ARIA Labels für Screen Reader -->
 <div 
@@ -522,6 +528,9 @@ present(alertController, animated: true)
 ```
 
 ## Best Practices
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese DO/DON'T-Regeln befolgst du beim Gestalten des Update-Dialogs.
 
 ### DO ✓
 

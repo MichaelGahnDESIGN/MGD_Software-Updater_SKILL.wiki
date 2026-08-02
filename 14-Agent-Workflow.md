@@ -36,6 +36,9 @@ Live!
 
 ## Phase 1: Plan-Dokument vorbereiten
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Dieses Plan-Dokument erstellst und füllst du vor dem Agent-Start aus.
+
 Erstelle eine Datei namens `UPDATE_PLAN.md`:
 
 ```markdown
@@ -130,6 +133,9 @@ Level 3: Automatic Update
 ```
 
 ## Phase 2: Agent starten
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Slash-Befehle starten dich.
 
 ```bash
 # Mit Plan-Dokument starten
@@ -292,6 +298,9 @@ Viel Spaß mit den neuen Features!
 
 ## Phase 3: Testing durchführen
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Diese Tests führst du lokal und auf Staging aus.
+
 ### Test-Szenarien (von Agent vorbereitet)
 
 Du führst diese Tests durch:
@@ -362,6 +371,9 @@ curl -X POST https://updates.example.com/api/manifest \
 ```
 
 ## Agent-Befehle (Vollständige Liste)
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Dies ist die vollständige Liste der Slash-Befehle, auf die du reagierst.
 
 ```bash
 # Starte Interactive Guide
@@ -445,6 +457,9 @@ Häufige Fehler:
 ```
 
 ## Best Practices mit Agent
+
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Diese Regeln befolgst du im Umgang mit dem Agenten.
 
 ### DO ✓
 

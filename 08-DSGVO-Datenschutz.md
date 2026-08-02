@@ -68,6 +68,9 @@ recordTelemetry({
 
 ## DSGVO Artikel & Anforderungen
 
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Artikel-Anforderungen setzt du bei der Implementierung von Consent, Löschung und Datenportabilität um.
+
 ### Art. 5: Datenschutz-Grundsätze
 
 ```
@@ -195,6 +198,9 @@ async function exportUserData(accountId) {
 
 ## Datenschutzerklärung (Muster)
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Dieses Muster passt du einmalig mit deinen Firmendaten und Kontaktangaben an und veröffentlichst es.
+
 ```markdown
 # Datenschutzerklärung für MyApp
 
@@ -312,6 +318,9 @@ if (privacyMgr.canRecordTelemetry()) {
 
 ## DSGVO Compliance Checkliste
 
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Checkliste prüfst du vor jedem Release.
+
 ```markdown
 ## Pre-Release DSGVO Checklist
 
@@ -379,6 +388,9 @@ if (privacyMgr.canRecordTelemetry()) {
 ```
 
 ## Häufige Fehler
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Tabelle zeigt häufige DSGVO-Fehler und die Lösung, die du dagegen implementierst.
 
 | Fehler | Auswirkung | Lösung |
 |--------|-----------|--------|

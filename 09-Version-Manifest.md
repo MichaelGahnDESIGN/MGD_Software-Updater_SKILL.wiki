@@ -303,6 +303,9 @@ function validateManifest(manifest) {
 
 ## Versionierungs-Strategien
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Welches Versionierungsschema du nutzt, ist eine Projekt-Entscheidung.
+
 ### Semantic Versioning (SemVer)
 
 ```
@@ -353,6 +356,9 @@ BUILD.FEATURE.RELEASE
 
 ## Manifest-Hosting
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Welche Hosting-Option du wählst, ist eine Infrastruktur-Entscheidung.
+
 ### Option 1: Static JSON File
 
 ```
@@ -396,6 +402,9 @@ If-None-Match: "d8e9f0a1b2c3d4e5"
 
 ## Manifest-Größe Optimierung
 
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Regel hältst du beim Erstellen des Manifests ein.
+
 ```javascript
 // FALSCH: Zu groß
 {
@@ -414,6 +423,9 @@ If-None-Match: "d8e9f0a1b2c3d4e5"
 **Ziel: Manifest < 5 KB, schneller Download**
 
 ## Manifest-Validierung (JSON Schema)
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Dieses Schema nutzt du, um eingehende Manifeste zu validieren.
 
 ```json
 {

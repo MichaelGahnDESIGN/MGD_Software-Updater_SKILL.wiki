@@ -8,6 +8,9 @@ Dieses Kapitel behandelt beide Ansätze.
 
 ## iOS App Store Updates
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Apple Developer Account, Xcode/TestFlight und App Store Connect richtest du einmalig ein.
+
 ### Anforderungen
 
 - **Apple Developer Account** ($99/Jahr)
@@ -172,6 +175,9 @@ const updateDialog = {
 ```
 
 ## Android App Store (Google Play) Updates
+
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Google Play Developer Account und Signing-Key richtest du einmalig ein.
 
 ### Anforderungen
 
@@ -361,7 +367,8 @@ public class OTAManager {
 }
 ```
 
-**Achtung:** Requires `REQUEST_INSTALL_PACKAGES` permission!
+> [!WARNING]
+> **⚠️ FALLSTRICK** — Requires `REQUEST_INSTALL_PACKAGES` permission!
 
 ## Cross-Platform (React Native / Flutter) OTA
 
@@ -441,6 +448,9 @@ shorebird patch android --target lib/main.dart
 ```
 
 ## Best Practices für Mobile
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Regeln für App Store, User Experience, Sicherheit und Zuverlässigkeit befolgst du bei der Implementierung.
 
 ### App Store Considerations
 
