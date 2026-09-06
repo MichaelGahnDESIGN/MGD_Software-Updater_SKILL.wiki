@@ -50,10 +50,10 @@ Dieser Skill begleitet dich in 2 Phasen:
 
 ## 📋 Skill-Komponenten
 
-- **[SKILL.md](https://github.com/MichaelGahnDESIGN/MGD-Software-Updater-Skill-Assistent/blob/main/skill/SKILL.md)** — 10-Schritt-Planungs-Wizard (1008 Zeilen)
-- **[Checklisten](https://github.com/MichaelGahnDESIGN/MGD-Software-Updater-Skill-Assistent/tree/main/checklists)** — 4 × (Planung, Implementation, Sicherheit, Launch)
-- **[Beispiele](https://github.com/MichaelGahnDESIGN/MGD-Software-Updater-Skill-Assistent/tree/main/examples)** — 12 Referenz-Pläne (Desktop, Mobile, Web, Backend)
-- **[Templates](https://github.com/MichaelGahnDESIGN/MGD-Software-Updater-Skill-Assistent/tree/main/templates)** — JSON-Schema, TypeScript Update-Client
+- **[SKILL.md](https://github.com/MichaelGahnDESIGN/MGD_Software-Updater_SKILL/blob/main/skill/SKILL.md)** — 10-Schritt-Planungs-Wizard (1008 Zeilen)
+- **[Checklisten](https://github.com/MichaelGahnDESIGN/MGD_Software-Updater_SKILL/tree/main/checklists)** — 4 × (Planung, Implementation, Sicherheit, Launch)
+- **[Beispiele](https://github.com/MichaelGahnDESIGN/MGD_Software-Updater_SKILL/tree/main/examples)** — 12 Referenz-Pläne (Desktop, Mobile, Web, Backend)
+- **[Templates](https://github.com/MichaelGahnDESIGN/MGD_Software-Updater_SKILL/tree/main/templates)** — JSON-Schema, TypeScript Update-Client
 
 ---
 
@@ -71,9 +71,9 @@ Dieser Skill begleitet dich in 2 Phasen:
 
 - Fragen? → Siehe [FAQ (Kapitel 15)](15-FAQ)
 - Begriffe unklar? → Siehe [Glossar (Kapitel 16)](16-Glossar)
-- Beispiel für deine Technologie? → Siehe [Repo-Beispiele](https://github.com/MichaelGahnDESIGN/MGD-Software-Updater-Skill-Assistent/tree/main/examples)
+- Beispiel für deine Technologie? → Siehe [Repo-Beispiele](https://github.com/MichaelGahnDESIGN/MGD_Software-Updater_SKILL/tree/main/examples)
 
 ---
 
 **Entwickelt von Michael Gahn DESIGN für KI-Agenten und Entwickler.**  
-[GitHub Repo](https://github.com/MichaelGahnDESIGN/MGD-Software-Updater-Skill-Assistent) • [Release v1.0](https://github.com/MichaelGahnDESIGN/MGD-Software-Updater-Skill-Assistent/releases/tag/1.0)
+[GitHub Repo](https://github.com/MichaelGahnDESIGN/MGD_Software-Updater_SKILL) • [Release v1.0](https://github.com/MichaelGahnDESIGN/MGD_Software-Updater_SKILL/releases/tag/1.0)
